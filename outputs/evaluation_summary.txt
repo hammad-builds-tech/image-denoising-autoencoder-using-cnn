@@ -1,0 +1,84 @@
+Image Denoising Autoencoder - evaluation summary
+============================================================
+
+Test set: BSDS500 held-out photos (256x256)
+  Noise              Method                    PSNR     SSIM
+  Gaussian s=0.10    Noisy input           20.28 dB   0.4060
+  Gaussian s=0.10    Gaussian blur         25.80 dB   0.6591
+  Gaussian s=0.10    Median filter         24.59 dB   0.5821
+  Gaussian s=0.10    Bilateral filter      22.49 dB   0.4984
+  Gaussian s=0.10    Non-local means       25.57 dB   0.6916
+  Gaussian s=0.10    Autoencoder (ours)    29.89 dB   0.8603
+  Gaussian s=0.20    Noisy input           14.76 dB   0.2033
+  Gaussian s=0.20    Gaussian blur         21.68 dB   0.4411
+  Gaussian s=0.20    Median filter         20.68 dB   0.3714
+  Gaussian s=0.20    Bilateral filter      15.13 dB   0.2139
+  Gaussian s=0.20    Non-local means       17.75 dB   0.3644
+  Gaussian s=0.20    Autoencoder (ours)    26.62 dB   0.7489
+  Gaussian s=0.30    Noisy input           11.91 dB   0.1237
+  Gaussian s=0.30    Gaussian blur         18.95 dB   0.3174
+  Gaussian s=0.30    Median filter         17.89 dB   0.2570
+  Gaussian s=0.30    Bilateral filter      12.04 dB   0.1262
+  Gaussian s=0.30    Non-local means       12.57 dB   0.1543
+  Gaussian s=0.30    Autoencoder (ours)    24.87 dB   0.6687
+  S&P 5%             Noisy input           18.10 dB   0.4425
+  S&P 5%             Gaussian blur         24.33 dB   0.6256
+  S&P 5%             Median filter         28.30 dB   0.8394
+  S&P 5%             Bilateral filter      18.06 dB   0.4156
+  S&P 5%             Non-local means       19.31 dB   0.4691
+  S&P 5%             Autoencoder (ours)    37.15 dB   0.9799
+  S&P 10%            Noisy input           15.09 dB   0.2681
+  S&P 10%            Gaussian blur         21.87 dB   0.4837
+  S&P 10%            Median filter         27.68 dB   0.8291
+  S&P 10%            Bilateral filter      15.08 dB   0.2501
+  S&P 10%            Non-local means       15.72 dB   0.2840
+  S&P 10%            Autoencoder (ours)    34.81 dB   0.9667
+  S&P 20%            Noisy input           12.09 dB   0.1441
+  S&P 20%            Gaussian blur         18.95 dB   0.3351
+  S&P 20%            Median filter         25.45 dB   0.7835
+  S&P 20%            Bilateral filter      12.09 dB   0.1346
+  S&P 20%            Non-local means       12.56 dB   0.1526
+  S&P 20%            Autoencoder (ours)    31.97 dB   0.9386
+  Average autoencoder PSNR 30.88 dB (noisy 15.37 dB, gain +15.51 dB), average SSIM 0.8605 (noisy 0.2646)
+  Autoencoder best PSNR in 6 of 6 noise settings
+
+Test set: CIFAR-10 test (32x32)
+  Noise              Method                    PSNR     SSIM
+  Gaussian s=0.10    Noisy input           20.33 dB   0.6564
+  Gaussian s=0.10    Gaussian blur         24.93 dB   0.8212
+  Gaussian s=0.10    Median filter         23.70 dB   0.7595
+  Gaussian s=0.10    Bilateral filter      22.16 dB   0.7280
+  Gaussian s=0.10    Non-local means       25.11 dB   0.8309
+  Gaussian s=0.10    Autoencoder (ours)    27.67 dB   0.9001
+  Gaussian s=0.20    Noisy input           14.80 dB   0.4049
+  Gaussian s=0.20    Gaussian blur         21.15 dB   0.6719
+  Gaussian s=0.20    Median filter         20.06 dB   0.6051
+  Gaussian s=0.20    Bilateral filter      15.13 dB   0.4194
+  Gaussian s=0.20    Non-local means       16.90 dB   0.5040
+  Gaussian s=0.20    Autoencoder (ours)    24.37 dB   0.8077
+  Gaussian s=0.30    Noisy input           11.94 dB   0.2703
+  Gaussian s=0.30    Gaussian blur         18.54 dB   0.5453
+  Gaussian s=0.30    Median filter         17.41 dB   0.4832
+  Gaussian s=0.30    Bilateral filter      12.05 dB   0.2747
+  Gaussian s=0.30    Non-local means       12.55 dB   0.2941
+  Gaussian s=0.30    Autoencoder (ours)    22.46 dB   0.7247
+  S&P 5%             Noisy input           18.14 dB   0.6416
+  S&P 5%             Gaussian blur         23.60 dB   0.7868
+  S&P 5%             Median filter         26.82 dB   0.8781
+  S&P 5%             Bilateral filter      18.09 dB   0.6234
+  S&P 5%             Non-local means       18.57 dB   0.6215
+  S&P 5%             Autoencoder (ours)    33.68 dB   0.9793
+  S&P 10%            Noisy input           15.08 dB   0.4670
+  S&P 10%            Gaussian blur         21.32 dB   0.6901
+  S&P 10%            Median filter         25.92 dB   0.8653
+  S&P 10%            Bilateral filter      15.06 dB   0.4526
+  S&P 10%            Non-local means       15.56 dB   0.4632
+  S&P 10%            Autoencoder (ours)    31.59 dB   0.9670
+  S&P 20%            Noisy input           12.05 dB   0.2939
+  S&P 20%            Gaussian blur         18.53 dB   0.5513
+  S&P 20%            Median filter         23.42 dB   0.8222
+  S&P 20%            Bilateral filter      12.05 dB   0.2848
+  S&P 20%            Non-local means       12.42 dB   0.2960
+  S&P 20%            Autoencoder (ours)    28.85 dB   0.9398
+  Average autoencoder PSNR 28.10 dB (noisy 15.39 dB, gain +12.71 dB), average SSIM 0.8864 (noisy 0.4557)
+  Autoencoder best PSNR in 6 of 6 noise settings

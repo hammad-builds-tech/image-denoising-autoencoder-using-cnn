@@ -1,0 +1,73 @@
+test_set,noise,method,mse,psnr_db,ssim
+CIFAR-10 test (32x32),Gaussian s=0.10,Noisy input,0.009289,20.333,0.6564
+CIFAR-10 test (32x32),Gaussian s=0.10,Gaussian blur,0.003374,24.926,0.8212
+CIFAR-10 test (32x32),Gaussian s=0.10,Median filter,0.00447,23.699,0.7595
+CIFAR-10 test (32x32),Gaussian s=0.10,Bilateral filter,0.006123,22.156,0.728
+CIFAR-10 test (32x32),Gaussian s=0.10,Non-local means,0.003238,25.109,0.8309
+CIFAR-10 test (32x32),Gaussian s=0.10,Autoencoder (ours),0.001803,27.666,0.9001
+CIFAR-10 test (32x32),Gaussian s=0.20,Noisy input,0.033258,14.798,0.4049
+CIFAR-10 test (32x32),Gaussian s=0.20,Gaussian blur,0.007769,21.154,0.6719
+CIFAR-10 test (32x32),Gaussian s=0.20,Median filter,0.009995,20.059,0.6051
+CIFAR-10 test (32x32),Gaussian s=0.20,Bilateral filter,0.030832,15.134,0.4194
+CIFAR-10 test (32x32),Gaussian s=0.20,Non-local means,0.021073,16.898,0.504
+CIFAR-10 test (32x32),Gaussian s=0.20,Autoencoder (ours),0.00385,24.37,0.8077
+CIFAR-10 test (32x32),Gaussian s=0.30,Noisy input,0.064166,11.939,0.2703
+CIFAR-10 test (32x32),Gaussian s=0.30,Gaussian blur,0.014111,18.541,0.5453
+CIFAR-10 test (32x32),Gaussian s=0.30,Median filter,0.018256,17.413,0.4832
+CIFAR-10 test (32x32),Gaussian s=0.30,Bilateral filter,0.062538,12.053,0.2747
+CIFAR-10 test (32x32),Gaussian s=0.30,Non-local means,0.056294,12.547,0.2941
+CIFAR-10 test (32x32),Gaussian s=0.30,Autoencoder (ours),0.005969,22.464,0.7247
+CIFAR-10 test (32x32),S&P 5%,Noisy input,0.015664,18.138,0.6416
+CIFAR-10 test (32x32),S&P 5%,Gaussian blur,0.004568,23.603,0.7868
+CIFAR-10 test (32x32),S&P 5%,Median filter,0.002479,26.817,0.8781
+CIFAR-10 test (32x32),S&P 5%,Bilateral filter,0.015841,18.086,0.6234
+CIFAR-10 test (32x32),S&P 5%,Non-local means,0.014302,18.573,0.6215
+CIFAR-10 test (32x32),S&P 5%,Autoencoder (ours),0.00051,33.681,0.9793
+CIFAR-10 test (32x32),S&P 10%,Noisy input,0.031405,15.081,0.467
+CIFAR-10 test (32x32),S&P 10%,Gaussian blur,0.007612,21.316,0.6901
+CIFAR-10 test (32x32),S&P 10%,Median filter,0.003009,25.922,0.8653
+CIFAR-10 test (32x32),S&P 10%,Bilateral filter,0.031521,15.064,0.4526
+CIFAR-10 test (32x32),S&P 10%,Non-local means,0.028358,15.556,0.4632
+CIFAR-10 test (32x32),S&P 10%,Autoencoder (ours),0.000811,31.592,0.967
+CIFAR-10 test (32x32),S&P 20%,Noisy input,0.062838,12.054,0.2939
+CIFAR-10 test (32x32),S&P 20%,Gaussian blur,0.014399,18.527,0.5513
+CIFAR-10 test (32x32),S&P 20%,Median filter,0.005149,23.423,0.8222
+CIFAR-10 test (32x32),S&P 20%,Bilateral filter,0.062866,12.051,0.2848
+CIFAR-10 test (32x32),S&P 20%,Non-local means,0.057993,12.42,0.296
+CIFAR-10 test (32x32),S&P 20%,Autoencoder (ours),0.001504,28.849,0.9398
+BSDS500 held-out photos (256x256),Gaussian s=0.10,Noisy input,0.009387,20.28,0.406
+BSDS500 held-out photos (256x256),Gaussian s=0.10,Gaussian blur,0.002737,25.804,0.6591
+BSDS500 held-out photos (256x256),Gaussian s=0.10,Median filter,0.003695,24.594,0.5821
+BSDS500 held-out photos (256x256),Gaussian s=0.10,Bilateral filter,0.005649,22.493,0.4984
+BSDS500 held-out photos (256x256),Gaussian s=0.10,Non-local means,0.002973,25.57,0.6916
+BSDS500 held-out photos (256x256),Gaussian s=0.10,Autoencoder (ours),0.001109,29.894,0.8603
+BSDS500 held-out photos (256x256),Gaussian s=0.20,Noisy input,0.033526,14.757,0.2033
+BSDS500 held-out photos (256x256),Gaussian s=0.20,Gaussian blur,0.006844,21.682,0.4411
+BSDS500 held-out photos (256x256),Gaussian s=0.20,Median filter,0.008669,20.677,0.3714
+BSDS500 held-out photos (256x256),Gaussian s=0.20,Bilateral filter,0.030764,15.135,0.2139
+BSDS500 held-out photos (256x256),Gaussian s=0.20,Non-local means,0.017948,17.745,0.3644
+BSDS500 held-out photos (256x256),Gaussian s=0.20,Autoencoder (ours),0.002367,26.617,0.7489
+BSDS500 held-out photos (256x256),Gaussian s=0.30,Noisy input,0.064509,11.912,0.1237
+BSDS500 held-out photos (256x256),Gaussian s=0.30,Gaussian blur,0.012779,18.951,0.3174
+BSDS500 held-out photos (256x256),Gaussian s=0.30,Median filter,0.016321,17.893,0.257
+BSDS500 held-out photos (256x256),Gaussian s=0.30,Bilateral filter,0.062721,12.036,0.1262
+BSDS500 held-out photos (256x256),Gaussian s=0.30,Non-local means,0.056407,12.574,0.1543
+BSDS500 held-out photos (256x256),Gaussian s=0.30,Autoencoder (ours),0.00352,24.874,0.6687
+BSDS500 held-out photos (256x256),S&P 5%,Noisy input,0.015543,18.101,0.4425
+BSDS500 held-out photos (256x256),S&P 5%,Gaussian blur,0.003798,24.326,0.6256
+BSDS500 held-out photos (256x256),S&P 5%,Median filter,0.001928,28.301,0.8394
+BSDS500 held-out photos (256x256),S&P 5%,Bilateral filter,0.015678,18.063,0.4156
+BSDS500 held-out photos (256x256),S&P 5%,Non-local means,0.011863,19.312,0.4691
+BSDS500 held-out photos (256x256),S&P 5%,Autoencoder (ours),0.000239,37.147,0.9799
+BSDS500 held-out photos (256x256),S&P 10%,Noisy input,0.031072,15.091,0.2681
+BSDS500 held-out photos (256x256),S&P 10%,Gaussian blur,0.006601,21.871,0.4837
+BSDS500 held-out photos (256x256),S&P 10%,Median filter,0.002157,27.681,0.8291
+BSDS500 held-out photos (256x256),S&P 10%,Bilateral filter,0.031161,15.078,0.2501
+BSDS500 held-out photos (256x256),S&P 10%,Non-local means,0.026924,15.725,0.284
+BSDS500 held-out photos (256x256),S&P 10%,Autoencoder (ours),0.000402,34.808,0.9667
+BSDS500 held-out photos (256x256),S&P 20%,Noisy input,0.062003,12.09,0.1441
+BSDS500 held-out photos (256x256),S&P 20%,Gaussian blur,0.012896,18.949,0.3351
+BSDS500 held-out photos (256x256),S&P 20%,Median filter,0.003239,25.453,0.7835
+BSDS500 held-out photos (256x256),S&P 20%,Bilateral filter,0.062023,12.089,0.1346
+BSDS500 held-out photos (256x256),S&P 20%,Non-local means,0.055687,12.563,0.1526
+BSDS500 held-out photos (256x256),S&P 20%,Autoencoder (ours),0.000758,31.966,0.9386

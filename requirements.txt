@@ -1,0 +1,18 @@
+# Image Denoising Autoencoder - Windows requirements
+#
+# Use 64-bit Python 3.10, 3.11 or 3.12 from python.org (TensorFlow needs
+# Python 3.10 or newer and is usually not yet available for the very newest
+# Python release). Tkinter for gui.py is included in the python.org installer.
+#
+# Install from the project folder:
+#     python -m pip install --upgrade pip
+#     pip install -r requirements.txt
+#
+# numpy is deliberately not pinned: TensorFlow selects the numpy version it
+# is compatible with.
+
+tensorflow>=2.16
+numpy
+pillow>=9.1
+matplotlib>=3.5
+opencv-python>=4.5
