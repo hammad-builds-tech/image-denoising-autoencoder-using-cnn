@@ -7,7 +7,7 @@ pip install -r requirements.txt
 python main.py
 ```
 
-`main.py` prints the results and opens the GUI. In the GUI, click **Open image** and pick any photo (for example one taken with your phone and copied to the laptop), then:
+`main.py` prints the results and opens the GUI. If `model.keras` is missing it is downloaded automatically from GitHub. In the GUI, click **Open image** and pick any photo (for example one taken with your phone and copied to the laptop), then:
 
 * **Gaussian / Salt & Pepper**: the app damages the photo with noise (use the LEVEL slider), then repairs it. Original, Noisy and Denoised are shown side by side with PSNR / SSIM.
 * **Fix my photo**: for a photo that is already noisy, blurry or small. No noise is added; the app repairs it (denoise + sharpen + 2x upscale).
